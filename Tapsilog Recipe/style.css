@@ -1,0 +1,22 @@
+h1 {
+    color: pink;
+}
+p {
+    color: aqua;
+}
+
+.read {
+    color: white;
+    background-color: black;
+}
+
+.unread {
+    color: white;
+    background-color: black;
+}
+
+h1 {
+    text-align: center;
+    font-style: oblique;
+    font-size: xx-large;
+}
