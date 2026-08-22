@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+* {
+    font-family: 'Roboto', condensed
+}
+
+h1 {
+    font-size: 3rem  ;
+}
+
+#silog-img {
+    width: 50%;
+    height: auto;
+}
+
+.img-box{
+    display: grid;
+    justify-content: center;
+
+}
+
+
+.ingredients .cont {
+    background-color: rgb(224, 224, 224);
+    padding: 20px;
+    border-radius: 20px;
+    margin: 10px;
+}
+
+.main-cont {
+    padding: 20px;
+    background-color: beige;
+}
