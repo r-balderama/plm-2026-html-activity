@@ -76,7 +76,7 @@ Tapsilog is a popular Filipino breakfast meal made with tapa
 (marinated beef), sinangag (garlic fried rice), and itlog (fried egg).
 It is a simple yet flavorful dish commonly served with vinegar, atchara,
 or other condiments.
-Ingredients of Tapsilog
+Ingredients of Tapsilo
 For the Tapa:
 • 500 g beef slices
 • 4 cloves garlic, minced
