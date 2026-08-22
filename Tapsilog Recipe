@@ -1,1 +1,74 @@
+<!DOCTYPE html> 
+<html>
+<head>  
+    <title>Tapsilog Recipe</title>
+</head>
 
+
+<body>
+
+    
+    <h1>Tapsilog Recipe</h1>
+    <p>Tapsilog is a popular Filipino breakfast meal made with tapa 
+        (marinated beef), sinangag (garlic fried rice), and itlog (fried egg). It is a simple yet flavorful dish commonly served with vinegar, atchara, or other condiments. 
+    </p>    
+    <h2>Ingredients for Tapa:</h2>
+<ul>
+<li>500g Beef Slices</li>
+<li>4 Cloves of Garlic, <b>Minced</b></li>
+<li>3 tablespoons Soy Sauce</li>
+<li>2 tablespoons Vinegar</li>
+<li>2 tablespoons Brown Sugar</li>
+<li>1/2 teaspoon Ground Black Pepper</li>
+<li>1 tablespoon Cooking Oil</li>    
+</ul>
+    <h2>For the Sinangag (Garlic Rice)</h2>
+<ul>
+<li>3 cups Cooked Rice</li>
+<li>4 Cloves of Garlic, <b>Minced</b></li>
+<li>1 tablespoon Cooking Oil</li>    
+</ul>
+
+    <h2>For the Itlog (Fried Rice)</h2>
+<ul>
+<li>2-3 eggs</li>
+<li>Cooking Oil</li>
+<li>Salt and Pepper</li>
+</ul>
+   
+    
+
+</body>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</html>
